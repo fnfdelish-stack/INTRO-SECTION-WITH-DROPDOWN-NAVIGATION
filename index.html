@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="flex flex-col " >
+<header >
+  <nav class="mx-auto container w-11/12 py-8 lg:py-10 md:py-10 flex justify-between">
+    <div class="flex lg:gap-25">
+      <img src="/images/logo.svg" alt="logo">
+      <div class="flex">
+           <ul class="hidden md:flex md:gap-15">
+          <li><a class="text-[hsl(0,0%,41%)] hover:cursor-pointer hover:text-[hsl(0,0%,8%)]" href="#">Features</a></li>
+          <li><a class="text-[hsl(0,0%,41%)] hover:cursor-pointer hover:text-[hsl(0,0%,8%)]" href="#">Company</a></li>
+          <li><a class="text-[hsl(0,0%,41%)] hover:cursor-pointer hover:text-[hsl(0,0%,8%)]" href="#">Careers</a></li>
+          <li><a class="text-[hsl(0,0%,41%)] hover:cursor-pointer hover:text-[hsl(0,0%,8%)]" href="#">About</a></li>
+        </ul>
+        </div>
+    </div>
+
+   <div>
+      <img src="/images/icon-menu.svg" alt="menu" class="block md:hidden ">
+     <div class="hidden md:block">
+        <ul class="lg:flex lg:gap-10 md:flex md:gap-10 ">
+          <li><a class="hover:cursor-pointer hover:text-[hsl(0,0%,8%)]" href="#">Login</a></li>
+          <button class="hover:cursor-pointer hover:text-[hsl(0,0%,8%)]"><a href="#">Register</a></button>
+        </ul>
+      </div>
+    </div>
+    
+  </nav>
+</header>
+
+<main class="lg:flex md:flex flex-row-reverse md:flex-row-reverse justify-center items-center mx-auto w-11/12 container md:gap-16 ">
+  <section >
+    <img class="hidden md:block lg:w-[400px]" src="/images/image-hero-desktop.png" alt="desktop-hero">
+    <img class="block md:hidden" src="/images/image-hero-mobile.png" alt="desktop-mobile">
+  </section>
+
+  <section class="font-[Epilogue]">
+   <div class="flex flex-col justify-start items-start gap-5 ">
+    <h1 class="text-4xl font-[700] pt-8 lg:font-extrabold text-black lg:text-[5.5rem] mb-2 md:w-[450px] text-start">Make remote work</h1>
+   <p class=" lg:text-lg  md:w-[400px] text-[hsl(0,0%,41%)]">
+  Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.</p>
+
+  <div class="lg:self-start lg:pt-5">
+    <button class="bg-black  text-white font-bold px-8 py-4 mt-3 rounded-2xl hover:text-black"> Learn more</button>
+  </div>
+
+    <div class="grid grid-cols-4 gap-10 self-start md:pt-60">
+    <img src="/images/client-databiz.svg" alt="databiz" class="w-18">
+    <img src="/images/client-audiophile.svg" alt="audio" class="w-18">
+    <img src="/images/client-meet.svg" alt="meet" class="w-18">
+    <img src="/images/client-maker.svg" alt="maker" class="w-18">
+  
+  </div>
+   </div>
+
+  </section>
+</main>
+
+  
+ 
+ 
+
+ 
+  
+
+
+
+
+  
+
+</body>
+</html>
